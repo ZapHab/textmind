@@ -27,7 +27,7 @@ Built as a portfolio project for the classic AI-automation order:
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/pedrosin/textmind.git
+git clone https://github.com/ZapHab/textmind.git
 cd textmind
 pip install -r requirements.txt
 ```
